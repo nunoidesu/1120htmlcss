@@ -1,0 +1,413 @@
+body{
+    margin: 0;
+}
+
+.header{
+    background-color: #dadada;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header p{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 68px;
+    font-size: 40px;
+}
+
+.bar{
+    width: 550px;
+    height: 54px;
+    margin-left: 158px;
+}
+
+.headui{
+    display: flex;
+    margin: 0 25px 0 25px;
+    list-style: none;
+}
+
+.licent{
+    margin: 0 50px 0 50px;
+}
+
+.mainvis{
+    display: flex;
+    justify-content: center;
+    height: auto;
+    margin-top: 47px;
+}
+
+.cate_1{
+    
+    text-align: center;
+    width: 100%;
+}
+
+.cate_1 h3{
+    margin-top: 50px;
+}
+
+.cate_1 ul{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    gap: 20px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.cate_1 li{
+    margin: 0;
+}
+
+.cate2{
+    display: flex;
+    justify-content: center;
+}
+
+.cate2 li{
+    list-style: none;
+    margin: 50px 47.5px 0px 47.5px;
+}
+
+
+.main-content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+
+.product-detail {
+    display: flex;
+    gap: 74px;
+    margin-bottom: 50px;
+    margin-top: 112px;
+}
+
+
+.product-image {
+    width: 45%;
+    height: 500px;
+    background-color: #e0e0e0;
+    position: relative; 
+    overflow: hidden;
+}
+
+.product-image .main-img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* 商品情報エリア */
+.product-info {
+    width: 55%;
+}
+
+.product-title {
+    font-size: 1.5em;
+    margin-top: 0;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+.product-description {
+    font-size: 0.9em;
+    color: #555;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+/* オプションボタンの共通スタイル */
+.option-buttons {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.option-button {
+    flex-grow: 1;
+    padding: 8px 15px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    cursor: pointer;
+    font-size: 0.85em;
+    white-space: nowrap;
+}
+
+.full-width-button {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    cursor: pointer;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+/* 小さいボタンエリア */
+.small-buttons-row {
+    display: flex;
+    gap: 10px;
+}
+
+.small-button {
+    padding: 8px 10px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    cursor: pointer;
+    font-size: 0.8em;
+}
+
+.small-button.wide-button {
+    flex-grow: 1;
+}
+
+/* --- 2. スペック/詳細情報テーブルセクション (spec-table-container) --- */
+.spec-table-container {
+    max-width: 750px;
+    margin: 0 auto 50px auto;
+}
+
+.spec-table {
+    display: flex;
+    width: 100%;
+    height: 350px;
+    border-collapse: collapse;
+}
+
+.spec-column {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.left-column {
+    width: 30%;
+    background-color: #e0e0e0;
+}
+
+.spec-item-title {
+    height: calc(100% / 7);
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    border-bottom: 1px solid #fff; /* セルの間の白い線 */
+    font-size: 0.9em;
+    box-sizing: border-box;
+}
+
+.spec-item-title:last-child {
+    border-bottom: none;
+}
+
+/* 右側の内容 (白背景) */
+.right-column {
+    width: 70%;
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-left: none; /* 左の線は左カラムに任せる */
+}
+
+.spec-item-content {
+    height: calc(100% / 7);
+    display: flex; 
+    align-items: center;
+    padding: 0 10px;
+    border-bottom: 1px solid #ccc;
+    font-size: 0.9em;
+    box-sizing: border-box;
+}
+
+.spec-item-content:last-child {
+    border-bottom: none;
+}
+
+/* --- 3. テキストブロックセクション (text-blocks) --- */
+.text-blocks {
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.text-block-title{
+    text-align: center;
+}
+
+.text-block {
+    width: 1163px;
+    height: 150px;
+    background-color: #e0e0e0;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.block-title {
+    font-size: 20px;
+    margin: 0;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.block-content {
+    font-size: 20px;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* レスポンシブ対応 (スマートフォン表示など) */
+@media (max-width: 768px) {
+    .product-detail {
+        flex-direction: column; /* 縦に並べる */
+        gap: 20px;
+    }
+    .product-image,
+    .product-info {
+        width: 100%;
+        height: auto;
+    }
+    .product-image {
+        /* スマートフォンでは高さを固定せず比率で表示 */
+        aspect-ratio: 2 / 3; 
+    }
+    .spec-column {
+        width: 50%; /* テーブルを縦に分割 */
+    }
+    .left-column {
+        width: 40%;
+    }
+    .right-column {
+        width: 60%;
+    }
+}
+
+/*footer*/
+.site-footer {
+    background-color: #f5f5f5; 
+    padding: 40px 20px;       
+    border-top: 1px solid #e0e0e0; 
+    font-family: sans-serif;  
+    color: #333;               
+}
+
+
+.footer-container {
+    display: flex;             
+    justify-content: space-between; 
+    max-width: 1200px;         
+    margin: 0 auto;            
+}
+
+
+.footer-column {
+    flex: 1;                     
+    padding: 0 25px;             
+    border-right: 1px solid #dcdcdc; 
+    text-align: center;
+}
+
+.footer-column:last-child {
+    border-right: none; 
+}
+
+
+.footer-column h3 {
+    font-size: 1.1rem;      
+    font-weight: bold;    
+    margin-top: 0;        
+    margin-bottom: 20px; 
+}
+
+
+.footer-column p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin: 15px 0;
+}
+
+
+.contact-button {
+    display: inline-flex; 
+    align-items: center;  
+    background-color: #fff;
+    border: 1px solid #ccc;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none; 
+    color: #333;
+    font-size: 0.9rem;
+    transition: background-color 0.3s;
+}
+
+.contact-button:hover {
+    background-color: #f9f9f9;
+}
+
+.contact-button i {
+    margin-right: 10px; 
+    font-size: 1.2rem;
+}
+
+
+.small-text {
+    font-size: 0.8rem;
+    color: #666;
+    line-height: 1.5;
+}
+
+
+.footer-column ul {
+    list-style: none; 
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column li {
+    margin-bottom: 12px; 
+}
+
+.footer-column ul a {
+    text-decoration: none;
+    color: #333;
+    font-size: 0.9rem;
+}
+
+.footer-column ul a:hover {
+    text-decoration: underline; 
+}
+
+
+.social-icons {
+    display: flex;      
+    margin-top: 25px;    
+    justify-content: center;
+}
+
+.social-icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;         
+    height: 40px;        
+    background-color: #ccc; 
+    border-radius: 50%;  
+    margin-right: 10px;  
+    color: #fff;         
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+.social-icon:hover {
+    opacity: 0.8;
+}
